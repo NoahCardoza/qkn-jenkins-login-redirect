@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Jenkins Login Redirect",
+  "version": "1.0",
+  "description": "Automatically redirects Jenkins 404 pages to the login page",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://jenkins.it-quickencs.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {}
+}
